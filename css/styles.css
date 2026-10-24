@@ -34,6 +34,11 @@ body {
   display: flex;
   flex-direction: column;
   background-color: #f3f3f3;
+  min-height: 100vh;
+}
+
+.hwmain {
+  flex-grow: 1;
 }
 
 .carCardContainer {
