@@ -1,0 +1,27 @@
+[
+  {
+    "imgurl": "./img/hotwheels/SauberFlyer.webp",
+    "name": "Sauber Flyer",
+    "color": "Black"
+  },
+  {
+    "imgurl": "./img/hotwheels/1988ChevroletSilverado3500.webp",
+    "name": "Chevrolet Silverado 3500",
+    "color": "White"
+  },
+  {
+    "imgurl": "./img/hotwheels/RenndienstCarrier.webp",
+    "name": "Renndienst Carrier",
+    "color": "White"
+  },
+  {
+    "imgurl": "./img/hotwheels/LBHauler.webp",
+    "name": "LB Hauler",
+    "color": "Sky Blue"
+  },
+  {
+    "imgurl": "./img/hotwheels/Team_Transport_-70_1.webp",
+    "name": "Team Transport 70 1",
+    "color": "Blue"
+  }
+]
