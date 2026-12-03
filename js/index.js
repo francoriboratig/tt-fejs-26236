@@ -38,6 +38,8 @@ const showProducts = (data) => {
     card.appendChild(button);
     button.appendChild(buttonIcon);
     cardContainer.appendChild(card);
+
+    console.log(element.name + " loaded");
   });
 };
 
