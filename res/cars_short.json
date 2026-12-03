@@ -1,0 +1,17 @@
+[
+  {
+    "imgurl": "./img/hotwheels/SauberFlyer.webp",
+    "name": "Sauber Flyer",
+    "color": "Black"
+  },
+  {
+    "imgurl": "./img/hotwheels/1988ChevroletSilverado3500.webp",
+    "name": "Chevrolet Silverado 3500",
+    "color": "White"
+  },
+  {
+    "imgurl": "./img/hotwheels/RenndienstCarrier.webp",
+    "name": "Renndienst Carrier",
+    "color": "White"
+  }
+]
